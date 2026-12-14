@@ -1,0 +1,5 @@
+*{box-sizing:border-box}body{margin:0;width:480px;max-width:100vw;background:#0e2225;color:#e7f6f0;font:14px/1.48 system-ui}main{padding:20px}
+header,nav,div{display:flex;align-items:center;gap:8px}header{justify-content:space-between;font-size:20px}small{font-size:12px;color:#81e6be}
+nav{margin:18px 0;flex-wrap:wrap}button{background:#19373a;color:inherit;border:1px solid #376060;padding:8px 13px;border-radius:7px;cursor:pointer;font:inherit}
+button[aria-pressed=true],.run{color:#0c2420;background:#89e4ba;font-weight:650}textarea,pre{width:100%;border:1px solid #355658;color:#def8ee;background:#08191c;border-radius:8px;margin:6px 0 12px;padding:12px;font:13px/1.5 Consolas,monospace}
+textarea{height:92px;resize:vertical}pre{white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:180px}p:empty{display:none}p{color:#ffe5ac}button:focus-visible,textarea:focus-visible{outline:2px solid #ffe5ac;outline-offset:2px}

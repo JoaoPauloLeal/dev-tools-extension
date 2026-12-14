@@ -1,0 +1,8 @@
+{
+  "manifest_version":3,
+  "name":"Bancada de dados",
+  "version":"1.0.0",
+  "description":"Compare JSON, formate SQL e revise CSV no próprio navegador.",
+  "action":{"default_popup":"index.html","default_title":"Bancada de dados"},
+  "content_security_policy":{"extension_pages":"script-src 'self'; object-src 'none'; connect-src 'none'"} 
+}
